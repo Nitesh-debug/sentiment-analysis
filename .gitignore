@@ -1,0 +1,85 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+.pytest_cache/
+.pytest-run/
+.coverage
+coverage.xml
+htmlcov/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ========================
+# Virtual Environments
+# ========================
+.venv/
+.venv311/
+.codex-venv/
+.research-venv/
+venv/
+ENV/
+env/
+
+# ========================
+# IDEs / Editors
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ========================
+# OS files (Windows / Mac)
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# Logs / Outputs
+# ========================
+logs/
+*.log
+outputs/
+checkpoints/
+runs/
+results/
+cache/
+
+# ========================
+# ML / Deep Learning
+# ========================
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pkl
+
+# Dataset (VERY IMPORTANT - don't upload huge data)
+dataset/
+videos/
+frames/
+optical_flow/
+
+# ========================
+# Jupyter Notebooks checkpoints
+# ========================
+.ipynb_checkpoints/
+
+# ========================
+# PyTorch / Torch cache
+# ========================
+torch_extensions/
+.cache/
+
+# ========================
+# Misc
+# ========================
+*.tmp
+*.bak
